@@ -16,19 +16,6 @@ print("Output:", solution.twoSum([-1, -2, -3, -4, -5], -8))
 print("Output:", solution.twoSum([10, 15, 21, 25, 30], 45))
 
 
-#2_contains_duplicate
-def contains_duplicate(nums: list[int]) -> bool:
-    seen = set()
-    for x in nums:
-        if x in seen:
-            return True
-        seen.add(x)
-    return False
-
-# Example
-print(contains_duplicate([1,2,3,1]))  # True
-print(contains_duplicate([1,2,3,4]))  # False
-
 #3_buy sell stock
 
 def check(prices:list)->int:
@@ -51,15 +38,7 @@ print(check_anagram('car','  rac'))
 
 #5_maxkadane_maximum subarry 
 
-def check(arr):
-    max_sum=arr[0]
-    curr_sum=arr[0]
-    for i in range(1,len(arr)):
-        curr_sum=max(arr[i],curr_sum+arr[i])
-        max_sum=max(max_sum,curr_sum)
-    return max_sum
-
-print(check([-2,1,-3,4,-1,2,1,-5,4]))
+ 
 
 #6_reverse_string
 
@@ -120,7 +99,7 @@ if __name__ == "__main__":
     checkzeros(arr)
     for num in arr:
         print(num, end=" ")
-
+#Longest substring
 def longestsubstring(s):
     max_len=0
     left=0
@@ -135,3 +114,4 @@ def longestsubstring(s):
 
 
 print(longestsubstring("geeksforgeeks"))
+

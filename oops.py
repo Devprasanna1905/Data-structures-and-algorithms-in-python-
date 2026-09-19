@@ -12,7 +12,7 @@ class BasicClass:
     """A simple class example"""
     
     def __init__(self, name, age):
-        """Constructor/Initializer"""
+        """Constructor/Initializer"""    
         self.name = name  # Instance variable
         self.age = age
     
